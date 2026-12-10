@@ -21,7 +21,7 @@ Um post no LinkedIn por etapa do estudo. Cada post traz **um** fato medido na mi
 | 06 | Onde os dados moram | A CPU só leu o frame, e a memória unificada levou tudo de volta para a GPU página por página: o passo seguinte ficou 12× mais lento. Com memória explícita, copia-se num sentido só | `06-onde-os-dados-moram/` | código pronto; falta texto |
 | R1 | Recapitulando a parte 1 | A parte 1 em 6 números medidos e uma regra para cada um (tabela "Parte 1 em 6 números" no README da raiz). Fecha a fase das bibliotecas e prepara a próxima: a cópia CPU↔GPU custa ~6 GB/s e trava o programa; a parte 2 é como esconder esse custo | raiz do repositório | texto a partir dos posts 01–06 |
 | 07 | Assincronia | Gravar o registro da missão enquanto a GPU filtra o próximo frame: 1,5× mais rápido, no teto previsto. E o cronômetro que mente: a chamada assíncrona "leva" 0,003 ms porque só enfileira o trabalho | `07-gravar-enquanto-calcula/` | código pronto; falta texto |
-| 08 | Streams e memória *pinned* | Uma fila por câmera | a criar | ideia |
+| 08 | Streams e memória fixada | Duas filas na GPU e a cópia "assíncrona" ainda segurou a CPU por 10 ms, com 0 % de sobreposição. Trocando só o tipo de memória da CPU para fixada: a chamada volta em 5 µs e 100 % da cópia anda junto com o cálculo (1,2× no total). E a cópia não ficou mais rápida: o limite é o PCIe ×4 | `08-copiar-sem-parar/` | código pronto; falta texto |
 | 09 | Primeiro kernel | Limiar de ponto quente na imagem térmica | a criar | ideia |
 | 10 | Atomics e memória compartilhada | Histograma de temperaturas de um painel | a criar | ideia |
 | 11 | Certificado | O que aprendi, com o certificado quando sair | — | depois do curso |
