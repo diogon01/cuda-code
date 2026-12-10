@@ -17,7 +17,7 @@ Um post no LinkedIn por etapa do estudo. Cada post traz **um** fato medido na mi
 | 02 | Espaços de execução | O especificador decide para onde a função é compilada; a política decide onde ela roda. CPU e GPU discordam no último bit em 91,9 % dos pixels, e uma chamada de host dentro de `__host__ __device__` passa só com aviso, e a GPU não escreve a saída, sem erro nenhum | `02-especificador-e-politica/` | código pronto; falta texto |
 | 03 | Iteradores e fusão | Maior mudança de temperatura entre duas passadas: sem o vetor do meio, o mesmo cálculo cai exatamente pela metade do tempo (2,00×), porque a GPU estava esperando a memória | `03-mudanca-entre-frames/` | código pronto; falta texto |
 | 04 | Dados em grade | `mdspan` no lote de frames térmicos (3D): com dimensões fixas custa zero (888 contra 880 instruções, mesmo tempo); com dimensões em tempo de execução gera 2,2× mais instruções e mesmo assim não fica mais lento | `04-grade-termica-mdspan/` | código pronto; falta texto |
-| 05 | Pensar em paralelo | Temperatura média por componente inspecionado | a criar | ideia |
+| 05 | Pensar em paralelo | Média de cada frame num lote de 64: o laço serial escondido dentro do algoritmo da GPU usa 3,6 % da banda; a CUB chega a 96 % e ainda erra 160× menos | `05-media-por-frame/` | código pronto; falta texto |
 | 06 | Onde os dados moram | Frames que ficam na GPU do começo ao fim | a criar | ideia |
 | 07 | Assincronia | Câmera → GPU → disco sem travar o UAV, visto no Nsight Systems | a criar | ideia |
 | 08 | Streams e memória *pinned* | Uma fila por câmera | a criar | ideia |
