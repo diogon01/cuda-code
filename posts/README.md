@@ -19,6 +19,7 @@ Um post no LinkedIn por etapa do estudo. Cada post traz **um** fato medido na mi
 | 04 | Dados em grade | `mdspan` no lote de frames térmicos (3D): com dimensões fixas custa zero (888 contra 880 instruções, mesmo tempo); com dimensões em tempo de execução gera 2,2× mais instruções e mesmo assim não fica mais lento | `04-grade-termica-mdspan/` | código pronto; falta texto |
 | 05 | Pensar em paralelo | Média de cada frame num lote de 64: o laço serial escondido dentro do algoritmo da GPU usa 3,6 % da banda; a CUB chega a 96 % e ainda erra 160× menos | `05-media-por-frame/` | código pronto; falta texto |
 | 06 | Onde os dados moram | A CPU só leu o frame, e a memória unificada levou tudo de volta para a GPU página por página: o passo seguinte ficou 12× mais lento. Com memória explícita, copia-se num sentido só | `06-onde-os-dados-moram/` | código pronto; falta texto |
+| R1 | Recapitulando a parte 1 | A parte 1 em 6 números medidos e uma regra para cada um (tabela "Parte 1 em 6 números" no README da raiz). Fecha a fase das bibliotecas e prepara a próxima: a cópia CPU↔GPU custa ~6 GB/s e trava o programa; a parte 2 é como esconder esse custo | raiz do repositório | texto a partir dos posts 01–06 |
 | 07 | Assincronia | Câmera → GPU → disco sem travar o UAV, visto no Nsight Systems | a criar | ideia |
 | 08 | Streams e memória *pinned* | Uma fila por câmera | a criar | ideia |
 | 09 | Primeiro kernel | Limiar de ponto quente na imagem térmica | a criar | ideia |
