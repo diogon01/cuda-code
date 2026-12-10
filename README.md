@@ -13,6 +13,10 @@ Todos os exemplos são **próprios** e vêm da robótica: imagem térmica de ins
 
 Os capítulos entram aos poucos, conforme rodam.
 
+## Requisitos
+
+Veja [`REQUISITOS.md`](REQUISITOS.md) e confira a sua máquina com `tools/verifica-ambiente.sh`.
+
 ## Máquina de referência
 
 Os exemplos precisam caber em **6 GB de memória de GPU** e são executados numa RTX 3050 Laptop (arquitetura Ampere, `sm_86`) com Ubuntu 26.04. A versão do CUDA Toolkit e do driver em que cada exemplo rodou fica registrada no README da pasta.
