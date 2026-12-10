@@ -1,0 +1,29 @@
+# Build e perfis (gerados; nunca versionar)
+/build/
+build-*/
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.qdrep
+
+# Saídas de exemplo geradas em execução
+/out/
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+
+# Segredos
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Config local do agente
+.claude/
+
+# Material de curso de terceiros nunca entra aqui
+reference/
