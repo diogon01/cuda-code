@@ -5,3 +5,4 @@ project(cuda_code LANGUAGES CXX)
 enable_testing()
 
 add_subdirectory(01-onde-o-codigo-roda)
+add_subdirectory(02-especificador-e-politica)

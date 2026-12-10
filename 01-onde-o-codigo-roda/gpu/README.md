@@ -1,14 +1,8 @@
-# Versão GPU (ainda não existe)
+# Versão GPU
 
-Esta pasta recebe a versão CUDA do capítulo depois que o CUDA Toolkit estiver
-instalado e o código tiver rodado na RTX 3050.
+A medição da GPU para a mesma linha (`bruto * ganho + offset`) está no capítulo 02, em `../../02-especificador-e-politica/`, porque é lá que entram `__host__ __device__` e a política de execução:
 
-O plano:
+- PTX: `fma.rn.f32`
+- SASS `sm_86` (RTX 3050): `FFMA`
 
-- `para_celsius` marcada para rodar também no device;
-- um `CMakeLists.txt` aqui dentro, que o `CMakeLists.txt` do capítulo inclui
-  sozinho quando o arquivo existir e o CUDA for encontrado;
-- a mesma verificação das variantes de CPU: o PTX (`nvcc -ptx`) e o SASS
-  `sm_86` (`cuobjdump -sass`) da linha `bruto * ganho + offset`.
-
-Nada de código GPU aqui antes de ele rodar.
+Esta pasta fica reservada para uma versão GPU própria do capítulo 01, se o livro precisar.

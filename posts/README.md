@@ -13,8 +13,8 @@ Um post no LinkedIn por etapa do estudo. Cada post traz **um** fato medido na mi
 
 | # | Etapa do estudo | Ideia do post | Pasta | Status |
 |---|---|---|---|---|
-| 01 | Onde o código roda | A mesma linha de C++ vira instruções diferentes no notebook, na Jetson e na GPU (o `g++` comum nem gera FMA) | `01-onde-o-codigo-roda/` | código pronto (parte CPU); falta GPU e texto |
-| 02 | Algoritmos prontos | Mapa térmico: o mesmo cálculo na CPU e na GPU, trocando só a política de execução | a criar | ideia |
+| 01 | Onde o código roda | A mesma linha de C++ vira instruções diferentes no notebook, na Jetson e na GPU (o `g++` comum nem gera FMA) | `01-onde-o-codigo-roda/` | código pronto; a medição da GPU está no 02 |
+| 02 | Espaços de execução | O especificador decide para onde a função é compilada; a política decide onde ela roda. CPU e GPU discordam no último bit em 91,9 % dos pixels, e uma chamada de host dentro de `__host__ __device__` passa só com aviso, e a GPU não escreve a saída, sem erro nenhum | `02-especificador-e-politica/` | código pronto; falta texto |
 | 03 | Iteradores e fusão | Estatísticas do frame da câmera sem cópia extra | a criar | ideia |
 | 04 | Dados 2D | A imagem térmica como grade 2D com `mdspan` | a criar | ideia |
 | 05 | Pensar em paralelo | Temperatura média por componente inspecionado | a criar | ideia |
